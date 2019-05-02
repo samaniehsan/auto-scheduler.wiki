@@ -1,0 +1,1 @@
+[Class Diagram](https://raw.githubusercontent.com/samaniehsan/auto-scheduler/master-documentation/documentation/Autoscheduler_UML.pdf)
